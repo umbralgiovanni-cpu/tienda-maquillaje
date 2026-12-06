@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Maquillaje — Maquillaje</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💄 Tienda de Maquillaje</h1>
+        <p>Venta en tianguis y pedidos por WhatsApp</p>
+        <a class="boton-whatsapp" href="https://wa.me/5215500000000?text=Hola%2C%20quiero%20ver%20su%20cat%C3%A1logo%20de%20maquillaje" target="_blank">
+            Pedir por WhatsApp
+        </a>
+    </header>
+
+    <main>
+        <h2>Catálogo</h2>
+
+        <nav class="filtros">
+            <a href="#" data-filtro="todos" class="activo">Todos</a>
+            <a href="#" data-filtro="rostro">Rostro</a>
+            <a href="#" data-filtro="ojos">Ojos</a>
+            <a href="#" data-filtro="labios">Labios</a>
+            <a href="#" data-filtro="uñas">Uñas</a>
+        </nav>
+
+        <section class="catalogo">
+            <article class="producto" data-categoria="labios">
+                <div class="emoji">💄</div>
+                <h3>Labial mate larga duración</h3>
+                <p class="precio">$85 MXN</p>
+                <p class="disponible">✅ En existencia</p><a class="boton-pedir" href="https://wa.me/5215500000000?text=Hola%2C%20quiero%20pedir%3A%20Labial%20mate%20larga%20duraci%C3%B3n%20%28%2485%29" target="_blank">Pedir por WhatsApp</a>
+            </article>
+            <article class="producto" data-categoria="labios">
+                <div class="emoji">✨</div>
+                <h3>Gloss brillo natural</h3>
+                <p class="precio">$70 MXN</p>
+                <p class="disponible">✅ En existencia</p><a class="boton-pedir" href="https://wa.me/5215500000000?text=Hola%2C%20quiero%20pedir%3A%20Gloss%20brillo%20natural%20%28%2470%29" target="_blank">Pedir por WhatsApp</a>
+            </article>
+            <article class="producto" data-categoria="rostro">
+                <div class="emoji">🧴</div>
+                <h3>Base líquida tono medio</h3>
+                <p class="precio">$180 MXN</p>
+                <p class="disponible">✅ En existencia</p><a class="boton-pedir" href="https://wa.me/5215500000000?text=Hola%2C%20quiero%20pedir%3A%20Base%20l%C3%ADquida%20tono%20medio%20%28%24180%29" target="_blank">Pedir por WhatsApp</a>
+            </article>
+            <article class="producto" data-categoria="rostro">
+                <div class="emoji">🌸</div>
+                <h3>Rubor en polvo rosa</h3>
+                <p class="precio">$95 MXN</p>
+                <p class="disponible">✅ En existencia</p><a class="boton-pedir" href="https://wa.me/5215500000000?text=Hola%2C%20quiero%20pedir%3A%20Rubor%20en%20polvo%20rosa%20%28%2495%29" target="_blank">Pedir por WhatsApp</a>
+            </article>
+            <article class="producto" data-categoria="ojos">
+                <div class="emoji">🎨</div>
+                <h3>Paleta de sombras 12 tonos</h3>
+                <p class="precio">$220 MXN</p>
+                <p class="disponible">✅ En existencia</p><a class="boton-pedir" href="https://wa.me/5215500000000?text=Hola%2C%20quiero%20pedir%3A%20Paleta%20de%20sombras%2012%20tonos%20%28%24220%29" target="_blank">Pedir por WhatsApp</a>
+            </article>
+            <article class="producto" data-categoria="ojos">
+                <div class="emoji">👁️</div>
+                <h3>Rímel volumen extremo</h3>
+                <p class="precio">$120 MXN</p>
+                <p class="disponible">✅ En existencia</p><a class="boton-pedir" href="https://wa.me/5215500000000?text=Hola%2C%20quiero%20pedir%3A%20R%C3%ADmel%20volumen%20extremo%20%28%24120%29" target="_blank">Pedir por WhatsApp</a>
+            </article>
+            <article class="producto" data-categoria="ojos">
+                <div class="emoji">🖊️</div>
+                <h3>Delineador líquido negro</h3>
+                <p class="precio">$65 MXN</p>
+                <p class="agotado">❌ Agotado por ahora</p>
+            </article>
+            <article class="producto" data-categoria="uñas">
+                <div class="emoji">💅</div>
+                <h3>Esmalte rojo clásico</h3>
+                <p class="precio">$55 MXN</p>
+                <p class="disponible">✅ En existencia</p><a class="boton-pedir" href="https://wa.me/5215500000000?text=Hola%2C%20quiero%20pedir%3A%20Esmalte%20rojo%20cl%C3%A1sico%20%28%2455%29" target="_blank">Pedir por WhatsApp</a>
+            </article>
+        </section>
+
+        <section class="como-pedir">
+            <h2>¿Cómo pedir?</h2>
+            <ol>
+                <li>Elige el producto del catálogo.</li>
+                <li>Toca "Pedir por WhatsApp", el mensaje ya va escrito.</li>
+                <li>Recógelo en el tianguis (Sábado y domingo) o acuerda la entrega.</li>
+            </ol>
+            <p><strong>Días de tianguis:</strong> Sábado y domingo</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Tienda de Maquillaje — página de ejemplo con catálogo y pedidos por WhatsApp.</p>
+    </footer>
+
+    <script>
+        // Filtros por categoría, sin recargar la página.
+        document.querySelectorAll('.filtros a').forEach(function (enlace) {
+            enlace.addEventListener('click', function (e) {
+                e.preventDefault();
+                var filtro = enlace.getAttribute('data-filtro');
+                document.querySelectorAll('.filtros a').forEach(function (a) {
+                    a.classList.toggle('activo', a === enlace);
+                });
+                document.querySelectorAll('.producto').forEach(function (tarjeta) {
+                    var mostrar = filtro === 'todos' || tarjeta.getAttribute('data-categoria') === filtro;
+                    tarjeta.style.display = mostrar ? '' : 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
